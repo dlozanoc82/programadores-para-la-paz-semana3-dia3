@@ -1,47 +1,47 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Daniel Alexander Lozano Cardoso
+Fecha: 30 de Abril de 2026
+Nombre de la rama: daniel-alexander-lozano-cardoso
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
+Respuesta: Significa ejecutar varias veces una misma acción o conjunto de instrucciones hasta que se cumpla una condición determinada.
 
 2. ¿Qué es un ciclo while?
 
-Respuesta:
+Respuesta: Es una estructura de programación que permite repetir un bloque de código mientras una condición sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
 
-Respuesta:
+Respuesta: La condición es la regla que el programa evalúa para decidir si el ciclo debe continuar o detenerse.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
 
-Respuesta:
+Respuesta: Porque si la variable nunca cambia, la condición puede seguir siendo verdadera siempre y el ciclo no terminaría. Lo cual se convertiria en un ciclo de ejecución infinito.
 
 5. ¿Qué es un ciclo infinito?
 
-Respuesta:
+Respuesta: Es un ciclo que nunca se detiene porque la condición siempre permanece verdadera.
 
 6. ¿Qué hace el comando npm run practicar?
 
-Respuesta:
+Respuesta: Ese comando ejecuta el archivo ciclo-while.js utilizando Node.js para practicar el funcionamiento de un ciclo while.
 
 7. ¿Dónde está definido el comando practicar?
 
-Respuesta:
+Respuesta: Está definido en el archivo package.json, dentro de la sección llamada scripts.
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
 
-Respuesta:
+Respuesta: node archivo.js ejecuta directamente un archivo JavaScript, mientras que npm run practicar ejecuta un script ya configurado dentro del package.json, en este caso el archivo ciclo-while.js.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
 
-Respuesta:
+Respuesta: Pienso que un ciclo while puede servir mucho para revisar varias fuentes de información porque permite repetir una misma acción varias veces hasta completar una tarea. Por ejemplo, así como una persona puede ir revisando página por página o fuente por fuente para comprobar si una noticia es verdadera, el ciclo while hace algo parecido en programación al continuar ejecutándose mientras todavía existan datos por analizar. Considero que esto se relaciona con la verificación de información, ya que no basta con revisar una sola fuente, sino que es importante comparar y analizar diferentes opiniones o datos antes de llegar a una conclusión. De esta manera, el ciclo representa un proceso ordenado y constante de revisión.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
 
-Respuesta:
+Respuesta: Considero que un ciclo se relaciona con el seguimiento de propuestas comunitarias porque ambos funcionan como procesos continuos que necesitan revisarse constantemente para verificar avances y resultados. Así como un ciclo repite instrucciones hasta cumplir una condición, en una comunidad también es necesario hacer seguimiento permanente a las propuestas para comprobar si realmente se están llevando a cabo y beneficiando a las personas. Pienso que esto ayuda a fortalecer la participación ciudadana y la transparencia, porque la comunidad puede observar el progreso, identificar problemas y proponer mejoras cuando sea necesario. Además, el seguimiento constante evita que las propuestas queden solo en promesas y permite tomar decisiones más responsables y organizadas.
